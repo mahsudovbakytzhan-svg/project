@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Новости</title>
+
+<link rel="stylesheet" href="./CSS/craet.css">
+<link rel="stylesheet" href="./CSS/index.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">  
+
+  <script src="./js/creat.js" defer></script>
+</head>
+<body>
+  <header class="header">
+      <a href="./index.html" class="header__logo">
+        <img src="./img/Logo (8).png" alt="logotip">
+      </a>
+      <nav class="header__nav">
+        <ol class="header__nav-list">
+          <li>
+             <a href="./index.html" class="header__nav-link--active" aria-current="page">
+              Новости
+             </a>
+          </li>
+          <li>
+            <a href="./categorya.html" class="header__nav-link" aria-current="page">
+              Категорий
+            </a>
+          </li>
+        </ol>
+      </nav>
+      <div class="header_author">
+        <a href="./login.html" class="header__button"> Войти</a>
+      </div>
+  </header>
+  <main>
+    <form class="conteiner_3">
+      <h1 class="news">Создание новости</h1>
+      <div class="box">
+        <p class="news-name">Название</p>
+        <input 
+        type="text"
+        placeholder="Введите название"
+        class="news_input">
+      </div>
+      <div class="box">
+        <p class="news-category">Категория</p>
+        <select name="categorya" id="categorya" class="news-categorya" placeholder="Выберите категорию">
+          <option value="1">Выберите категорию</option>
+          <option value="2">string</option>
+          <option value="3">Спорт</option>
+          <option value="4">Политика</option>         
+        </select>
+      </div>
+      <div class="box">
+        <p class="news-cover">Обложка</p>
+        <input type="file"
+        class="cover-input"
+        placeholder="Не Выберите"
+        >
+      </div>
+      <div class="box">
+        <p class="news-content">Контент</p>
+        <textarea 
+        id="news-textarea" 
+        cols="50"
+        rows="8"
+        class="news-contents"
+        ></textarea>
+      </div>
+      <button class="button-blue">Добавить новость</button>
+    </form>
+  </main>
+</body>
+</html>

@@ -1,0 +1,39 @@
+.conteiner{
+    display: flex;
+    flex-direction: column;
+    margin-left: 220px;
+    margin-top: 50px;
+}
+.name{
+  font-size: 32px;
+  color:#000000;
+  font-weight: bold;
+  margin: 0px 0px 24px 0px ;
+}
+.title-form{
+  margin: 0px 0px 8px 0px ;
+}
+.title{
+  font-size: 16px;
+  color:#000000;
+  margin: 0px ;
+}
+.input-title{
+  width: 1000px;
+  height: 56px;
+  border: 1px solid #D1D5DB;
+  border-radius: 8px;
+}
+.button-title{
+  width: 215px;
+  height: 48px;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  background-color:#0077B6 ;
+  color: #ffffff;
+  border: none;
+  margin: 24px 0px 0px 0px ;
+  border-radius: 8px;
+  
+}

@@ -1,0 +1,17 @@
+
+@import url(header.css);
+@import url(news.css);
+
+
+*,
+*::before,
+*::after{ 
+  box-sizing: border-box;
+}
+
+body{
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Inter, sans-serif;
+  width: 1440px;
+}

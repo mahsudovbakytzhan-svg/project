@@ -1,0 +1,86 @@
+.admin{
+  display: flex;
+  align-items: center;
+  gap: 12px;
+ 
+}
+.main__h1{
+  border-radius: 50%;
+  border: 1px solid#F0F0F0;
+  color: #C1121F;
+  width: 32px;
+  height: 32px;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  margin-left: auto;
+}
+main{
+    margin-left: 58px;
+  margin-right: 58px;
+  gap: 30px;
+  width: 648px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  
+}
+.card{
+  display: flex;
+  gap: 30px;
+  height: 200px;
+
+}
+.image{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+h2{
+   font-size: 18px;
+   color:#3D3D3D ;
+}
+p{
+  font-size: 14px;
+  color: #3D3D3D;
+}
+a{
+  text-decoration: none;
+}
+.admin{
+  margin-left: auto;
+  height: 32px;
+}
+.button{
+  margin-left: 179px;
+  margin-top: 12px;
+  display: flex;
+  gap: 8px;
+}
+.cnopka{
+  width: 140px;
+  height: 40px;
+  background-color: #0077B6;
+  border-radius: 8px;
+  border: none;
+  color: #ffffff;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.delete{
+  width: 91px;
+  height: 40px;
+  background-color: #C1121F;
+  border-radius: 8px;
+  border: none;
+  color: #ffffff;
+}
+.img{
+  width: 200px;
+  height: 200px;
+}
+
+

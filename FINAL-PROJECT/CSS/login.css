@@ -1,0 +1,81 @@
+body{
+  margin: 0;
+  padding: 0;
+ height: 800px;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+}
+
+
+
+.conteiner_1{
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ 
+ width: 500px;
+ height:492px;
+ border: 1px solid #E6E6E6;
+ border-radius: 32px;
+}
+img{
+  margin-top: 48px;
+}
+.box1{
+  width: 436px;
+  height: 82px;
+  margin-top: 32px;
+}
+.password-input {
+  height: 46px;
+  width: 436px;
+  border-radius: 12px;
+  border: 1px solid #E6E6E6;
+  
+}
+.email-input{
+  height: 46px;
+  width: 436px;
+  border-radius: 12px;
+  border: 1px solid #E6E6E6;
+}
+.text-input{
+  height: 46px;
+  width: 436px;
+  border-radius: 12px;
+  border: 1px solid #E6E6E6;
+}
+p{
+  margin: 0;
+}
+.button__blue{
+  margin-top: 32px;
+  width: 436px;
+  height: 48px;
+  background-color:#0077B6 ;
+  border: none;
+  color: #ffffff;
+  border-radius: 8px;
+}
+.open{
+  margin-top: 32px;
+}
+.box2{
+  margin-top: 24px;
+}
+
+.conteiner__2{
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ 
+ width: 500px;
+ height:498px;
+ border: 1px solid #E6E6E6;
+ border-radius: 32px;
+}
+.box3{
+  margin-top: 10px;
+}
+
